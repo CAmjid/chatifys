@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "479845297977",
+    "project_id": "chatifys-b4b13",
+    "storage_bucket": "chatifys-b4b13.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:479845297977:android:ed37fd5a72b190b02882e8",
+        "android_client_info": {
+          "package_name": "com.example.chatifys"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "479845297977-o47j3tag430989c6cq0utp4tkn40djc9.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.chatifys",
+            "certificate_hash": "1e0cb565f5b14d415cdf8cfdc77c1475750e085a"
+          }
+        },
+        {
+          "client_id": "479845297977-hoakn2i376cp12l6gj5n2bm5nee3p2ut.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCB_CzCGvhFEQ4EMlw0MUaGz9dPHG-zAeM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "479845297977-hoakn2i376cp12l6gj5n2bm5nee3p2ut.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
